@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+hand_landmarker.task
+hand_landmarker.part
